@@ -37,13 +37,14 @@ Anyone who can use your Chrome profile can see the data Folzi stores in it.
 | When you start a trial | Install ID | One trial for each install |
 | When you open checkout | Install ID and the plan you chose | To connect the purchase to your Folzi |
 | When you activate, refresh or manage Pro | License key when you activate or free a device, or the license token saved on your computer; install ID and operating system. Active licenses are checked about once a day | To check your license on up to 3 devices |
+| When our server sees signs of abuse | A count of what happened (such as too many wrong license keys) and, where it applies, the license or customer. No IP address | To protect licenses and our service. Kept up to 90 days |
 | When you ask for your license key | The email address you type | To email your key if that address bought Pro |
 
 The install ID is random and created on your computer. It is not linked to your identity unless you buy or activate Pro, when it is linked to your license.
 
 We never receive your files, file names, folder names, clipboard, tags, the pages you visit or what you type on websites. Folzi does not send feature-usage statistics.
 
-**IP address:** Our server sees your network (IP) address when Folzi contacts it, as every website does. We use it briefly in memory to limit abuse and do not save it in our database. Our hosting provider may process it and keep its own logs. If a network provider gives us a two-letter country code, we may store that code with the install record or check-in.
+**IP address:** Our server sees your network (IP) address when Folzi contacts it, as every website does. We use it only in memory, turned into a one-way code, to limit abuse and do not save it in our database. Our hosting provider may process it and keep its own logs. If a network provider gives us a two-letter country code, we may store that code with the install record or check-in.
 
 ## Payments
 
@@ -69,6 +70,8 @@ We may also disclose data if the law requires it.
 - Anonymous install records: kept to count installs over time.
 - Daily check-ins: up to 400 days.
 - Payment notifications from Dodo: up to 180 days.
+- Security records, such as counts of wrong license keys: up to 90 days. If we block an install, license or customer, we keep that record for as long as it is needed.
+- Comments you leave when you uninstall: up to 1 year.
 - Pro customer, license and payment records: as long as needed for your license and for tax and accounting law.
 
 ## Your choices
