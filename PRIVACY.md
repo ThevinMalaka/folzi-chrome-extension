@@ -34,9 +34,9 @@ Anyone who can use your Chrome profile can see the data Folzi stores in it.
 | After install | A random install ID, Folzi version, operating system, processor type, Chrome version and browser language | To count installs |
 | At most once a day, while Chrome runs | Install ID, Folzi version, plan, Chrome version and whether you finished the welcome steps | To count active users. You can turn this off in Settings, Privacy |
 | When you uninstall | Chrome opens our goodbye page with the install ID and version. If you turned off the daily check-in, these are not included. If you choose to answer, we receive your reason and comment | To learn why people leave |
-| When you start a trial | Install ID | One trial for each install |
+| When you start a trial | Install ID, and the cookie described below | One trial for each install and browser |
 | When you open checkout | Install ID and the plan you chose | To connect the purchase to your Folzi |
-| When you activate, refresh or manage Pro | License key when you activate or free a device, or the license token saved on your computer; install ID and operating system. Active licenses are checked about once a day | To check your license on up to 3 devices |
+| When you activate, refresh or manage Pro | License key when you activate or free a device, or the license token saved on your computer; install ID and operating system. Active licenses are checked about once a day, or more often after signs of abuse | To check your license on up to 3 devices |
 | When our server sees signs of abuse | A count of what happened (such as too many wrong license keys) and, where it applies, the license or customer. No IP address | To protect licenses and our service. Kept up to 90 days |
 | When you ask for your license key | The email address you type | To email your key if that address bought Pro |
 
@@ -45,6 +45,8 @@ The install ID is random and created on your computer. It is not linked to your 
 We never receive your files, file names, folder names, clipboard, tags, the pages you visit or what you type on websites. Folzi does not send feature-usage statistics.
 
 **IP address:** Our server sees your network (IP) address when Folzi contacts it, as every website does. We use it only in memory, turned into a one-way code, to limit abuse and do not save it in our database. Our hosting provider may process it and keep its own logs. If a network provider gives us a two-letter country code, we may store that code with the install record or check-in.
+
+**Cookie:** When you start a trial, our server sets one cookie in your browser that says a trial was used. It holds no ID and lasts up to 400 days. It stops a second trial after reinstalling. You can delete it in Chrome.
 
 ## Payments
 

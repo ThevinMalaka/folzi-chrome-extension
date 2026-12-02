@@ -6,7 +6,7 @@
 
 <p align="center">Smart File Picker, Download Manager & Clipboard History for Chrome</p>
 
-<p align="center"><a href="#what-you-can-do">Features</a> | <a href="#how-to-start">How to start</a> | <a href="#free-and-pro">Free and Pro</a> | <a href="PRIVACY.md">Privacy policy</a> | <a href="https://github.com/ThevinMalaka/folzi-chrome-extension/issues">Support</a></p>
+<p align="center"><a href="https://folzi.up.railway.app"><strong>Website</strong></a> | <a href="#what-you-can-do">Features</a> | <a href="#how-to-start">How to start</a> | <a href="#free-and-pro">Free and Pro</a> | <a href="PRIVACY.md">Privacy policy</a> | <a href="https://github.com/ThevinMalaka/folzi-chrome-extension/issues">Support</a></p>
 
 ![Folzi: The right file. Every upload.](images/banner.png)
 
@@ -52,7 +52,7 @@ Browse and preview the folders you connect. Keep the files, text and links you s
 
 ## How to start
 
-1. Install Folzi from the Chrome Web Store. The link will be added here when the listing is live.
+1. Install Folzi from the Chrome Web Store. The link will be added here when the listing is live. Until then, see the [Folzi website](https://folzi.up.railway.app).
 2. Pin Folzi to the Chrome toolbar.
 3. Click an upload button on a website. Folzi opens.
 4. Optional: connect a folder, turn on Downloads, or turn on clipboard history.
@@ -71,14 +71,16 @@ Folzi needs Chrome 119 or newer on a computer. It does not run in Incognito wind
 |---|---|---|
 | Smart picker, downloads and file versions | Yes | Yes |
 | Connected folders | 1 | 10 |
-| Clipboard items | 50 | 1,000 |
+| Clipboard items you can open | 3 newest | 1,000 |
 | Smart Kits | 1 | 100 |
 | Pinned files | 5 | 500 |
 | Activity history | 7 days | 90 days |
 | Create and add file tags | No | Yes |
 | Devices per license | - | 3 |
 
-Try Pro free for 7 days, with no card. Pro is available monthly, yearly or once for life. If Pro ends, your saved data is not deleted.
+On Free, older clipboard items stay on your computer and show blurred. Pro opens them, and you can export or delete them at any time.
+
+Try Pro free for 7 days, with no card. Pro is available monthly, yearly or once for life. If Pro ends, your saved data is not deleted. Pro checks its license about once a day and works offline for up to 4 days. See [plans and prices](https://folzi.up.railway.app/pricing).
 
 ## Permissions
 
@@ -100,6 +102,8 @@ Try Pro free for 7 days, with no card. Pro is available monthly, yearly or once 
 Your files, file names, folders, clipboard history, tags and activity are stored on your computer and are not sent to us. Folzi sends a small anonymous check-in to count installs and active users, and you can turn off the daily check-in in Settings. Read the full [privacy policy](PRIVACY.md).
 
 ## Support
+
+Help and answers: [folzi.up.railway.app/help](https://folzi.up.railway.app/help)
 
 Found a problem or have an idea? [Open an issue](https://github.com/ThevinMalaka/folzi-chrome-extension/issues).
 
