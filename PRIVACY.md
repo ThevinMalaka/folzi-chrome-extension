@@ -18,8 +18,8 @@ Folzi stores this only in your browser. It is never sent to us.
 | Data | Details |
 |---|---|
 | Files, file names and folders | Available only when you connect a folder, turn on Downloads or file access, or attach a file. File contents are read on your computer when needed for what you ask, such as previewing, approving or attaching a file. |
-| Downloads | Listed only if you turn on Downloads. For the website a file came from, Folzi keeps only its name, not the full link. |
-| Clipboard history | Off until you turn it on. It keeps what you copy on websites in Chrome, or what you choose to save. |
+| Downloads | Listed only after you allow it, on the welcome screen or the Downloads page. For the website a file came from, Folzi keeps only its name, not the full link. |
+| Clipboard history | Switched on when you press Get started on Folzi's welcome screen, unless you switch it off there. You can turn it off any time. It keeps what you copy on websites in Chrome, or what you choose to save. |
 | Activity | File name, website name, time and status for files you attached with Folzi. Kept for 7 days on Free and 90 days on Pro. |
 | Versions, Smart Kits, tags, pins and settings | Everything you organize in Folzi. |
 
@@ -88,7 +88,7 @@ We may also disclose data if the law requires it.
 
 | Permission | Why Folzi uses it |
 |---|---|
-| Read and change data on websites (http and https) | Detects upload buttons and opens the picker, attaches the file you choose, pastes text you choose, and records copies if you turn on clipboard history. Folzi does not submit forms or send page content to us. |
+| Read and change data on websites (http and https) | Detects upload buttons and opens the picker, attaches the file you choose, pastes text you choose, and records copies while clipboard history is on. Folzi does not submit forms or send page content to us. |
 | Storage | Keeps settings and license information on your computer |
 | Alarms | Runs the daily check-in and license check, and clears old activity |
 | Side panel | Keeps Folzi open beside a page |
@@ -96,7 +96,7 @@ We may also disclose data if the law requires it.
 | Offscreen document | Reads a downloaded file you choose, only after you turn on Chrome's "Allow access to file URLs" |
 | Context menus | Adds "Paste from Folzi" when you right-click a text box |
 | Downloads and opening downloads (optional) | Lists, manages and opens your Chrome downloads when you ask |
-| Download popup (optional) | If you turn it on, hides Chrome's download bubble and shows Folzi's own card with the progress. Chrome's own warning still appears for unsafe files. The website you are on cannot read the card |
+| Download popup (optional) | After you allow downloads, and unless you switch it off, hides Chrome's download bubble and shows Folzi's own card with the progress. Chrome's own warning still appears for unsafe files. The website you are on cannot read the card |
 | Clipboard read (optional) | Saves what is on your clipboard when you press the button |
 | File URLs (optional) | Reads a downloaded file by its location. Read-only |
 

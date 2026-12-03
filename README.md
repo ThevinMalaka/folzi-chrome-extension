@@ -40,7 +40,7 @@ See your Chrome downloads grouped by day. Search, filter, pause, resume and open
 
 ### Clipboard history
 
-Keep the text you copy on websites, then paste it with one click, or right-click a text box and choose "Paste from Folzi". It is off until you turn it on.
+Keep the text you copy on websites, then paste it with one click, or right-click a text box and choose "Paste from Folzi". It starts when you press Get started on the welcome screen, where you can switch it off. You can turn it off any time.
 
 ![Clipboard history pasting into a message](images/screenshot-4-clipboard.png)
 
@@ -55,7 +55,7 @@ Browse and preview the folders you connect. Keep the files, text and links you s
 1. Install Folzi from the Chrome Web Store. The link will be added here when the listing is live. Until then, see the [Folzi website](https://folzi.up.railway.app).
 2. Pin Folzi to the Chrome toolbar.
 3. Click an upload button on a website. Folzi opens.
-4. Optional: connect a folder, turn on Downloads, or turn on clipboard history.
+4. Optional: connect a folder.
 
 Folzi needs Chrome 119 or newer on a computer. It does not run in Incognito windows.
 
@@ -88,7 +88,7 @@ Try Pro free for 7 days, with no card. Pro is available monthly, yearly or once 
 
 | Permission | Why Folzi asks for it |
 |---|---|
-| Websites (http and https) | Opens the picker on upload buttons, pastes into text boxes, and records copies if you turn on clipboard history |
+| Websites (http and https) | Opens the picker on upload buttons, pastes into text boxes, and records copies while clipboard history is on |
 | Storage | Saves your settings and license on your computer |
 | Alarms | Runs the daily check-in and license check |
 | Side panel | Keeps Folzi open beside a page |
@@ -96,7 +96,7 @@ Try Pro free for 7 days, with no card. Pro is available monthly, yearly or once 
 | Offscreen document | Reads a downloaded file you choose, after you turn on file access |
 | Context menus | Adds "Paste from Folzi" to the right-click menu |
 | Downloads (optional) | Lists and opens your Chrome downloads |
-| Download popup (optional) | Shows Folzi's download card instead of Chrome's, only if you turn it on |
+| Download popup (optional) | Shows Folzi's download card instead of Chrome's, after you allow downloads |
 | Clipboard read (optional) | Saves what you copied when you press the button |
 | File URLs (optional) | Reads a downloaded file when you attach it |
 
