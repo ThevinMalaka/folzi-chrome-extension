@@ -69,7 +69,9 @@ Folzi needs Chrome 119 or newer on a computer. It does not run in Incognito wind
 
 | | Free | Pro |
 |---|---|---|
-| Smart picker, downloads and file versions | Yes | Yes |
+| Smart picker and downloads | Yes | Yes |
+| Documents with versions | 3 | Unlimited |
+| Wrong-version warning | Yes | Yes |
 | Connected folders | 1 | 10 |
 | Clipboard items you can open | 3 newest | 1,000 |
 | Smart Kits | 1 | 100 |
