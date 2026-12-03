@@ -22,7 +22,12 @@ Folzi is a Chrome extension that helps you find and attach the right file when a
 
 ### Smart file picker
 
-Choose from recent files, your folders or your downloads, or search them all. Turn the picker off for one site or everywhere.
+Four tabs: Recent, My folders, Versions and Downloads. Or search them all at once.
+
+- Every file shows the folder it is in, so files with the same name are easy to tell apart.
+- The bigger view adds a sidebar with your folders, plus dates and sizes.
+- Choose up to 10 files where the site allows it, and check the list before you attach.
+- Turn the picker off for one site or everywhere.
 
 ![Folzi picker with recent files, folders and downloads](images/screenshot-1-upload.png)
 
@@ -32,9 +37,23 @@ Group the versions of a resume, proposal or invoice and mark the approved one. F
 
 ![File versions and the wrong version warning](images/screenshot-2-versions.png)
 
+The Versions tab in the picker shows the one to send for each document. The other versions are one click away.
+
+### Preview
+
+Press the eye next to a file to see a picture, PDF or text (up to 20 MB) before you attach it. Make it full screen, or open it in a new tab while the picker waits. The preview is made on your computer.
+
+![Picture preview in the Folzi picker](images/screenshot-7-preview.png)
+
+### Popup and side panel
+
+Clipboard, Downloads, Smart Kits and Pinned each have their own tab, and the popup adds one for the site you are on. One search box covers your files, downloads and copied text.
+
+![Folzi popup tabs: clipboard, downloads and Smart Kits](images/screenshot-6-popup.png)
+
 ### Download manager
 
-See your Chrome downloads grouped by day. Search, filter, pause, resume and open them. Folzi asks for permission first.
+See your Chrome downloads grouped by day. Search, filter, preview, pause, resume and open them. Progress shows in the popup and on Folzi's toolbar icon, and in a small card on the page if you allow it. Folzi asks for permission first.
 
 ![Downloads grouped by day with search and filters](images/screenshot-3-downloads.png)
 
@@ -70,6 +89,7 @@ Folzi needs Chrome 119 or newer on a computer. It does not run in Incognito wind
 | | Free | Pro |
 |---|---|---|
 | Smart picker and downloads | Yes | Yes |
+| File preview and full screen | Yes | Yes |
 | Documents with versions | 3 | Unlimited |
 | Wrong-version warning | Yes | Yes |
 | Connected folders | 1 | 10 |
