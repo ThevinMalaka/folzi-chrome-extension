@@ -96,6 +96,7 @@ Try Pro free for 7 days, with no card. Pro is available monthly, yearly or once 
 | Offscreen document | Reads a downloaded file you choose, after you turn on file access |
 | Context menus | Adds "Paste from Folzi" to the right-click menu |
 | Downloads (optional) | Lists and opens your Chrome downloads |
+| Download popup (optional) | Shows Folzi's download card instead of Chrome's, only if you turn it on |
 | Clipboard read (optional) | Saves what you copied when you press the button |
 | File URLs (optional) | Reads a downloaded file when you attach it |
 

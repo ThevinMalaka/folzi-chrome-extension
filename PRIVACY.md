@@ -96,6 +96,7 @@ We may also disclose data if the law requires it.
 | Offscreen document | Reads a downloaded file you choose, only after you turn on Chrome's "Allow access to file URLs" |
 | Context menus | Adds "Paste from Folzi" when you right-click a text box |
 | Downloads and opening downloads (optional) | Lists, manages and opens your Chrome downloads when you ask |
+| Download popup (optional) | If you turn it on, hides Chrome's download bubble and shows Folzi's own card with the progress. Chrome's own warning still appears for unsafe files. The website you are on cannot read the card |
 | Clipboard read (optional) | Saves what is on your clipboard when you press the button |
 | File URLs (optional) | Reads a downloaded file by its location. Read-only |
 
