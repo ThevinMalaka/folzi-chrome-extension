@@ -71,7 +71,7 @@ Browse and preview the folders you connect. Keep the files, text and links you s
 
 ## How to start
 
-1. Install Folzi from the Chrome Web Store. The link will be added here when the listing is live. Until then, see the [Folzi website](https://folzi.up.railway.app).
+1. [Install Folzi from the Chrome Web Store](https://chromewebstore.google.com/detail/folzi-smart-file-picker-d/ciclcbcbjjoaljnnopnioehlmabdpojb). It is free.
 2. Pin Folzi to the Chrome toolbar.
 3. Click an upload button on a website. Folzi opens.
 4. Optional: connect a folder.
