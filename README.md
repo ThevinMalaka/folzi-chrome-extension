@@ -6,7 +6,7 @@
 
 <p align="center">Smart File Picker, Download Manager & Clipboard History for Chrome</p>
 
-<p align="center"><a href="https://folzi.up.railway.app"><strong>Website</strong></a> | <a href="#what-you-can-do">Features</a> | <a href="#how-to-start">How to start</a> | <a href="#free-and-pro">Free and Pro</a> | <a href="PRIVACY.md">Privacy policy</a> | <a href="https://github.com/ThevinMalaka/folzi-chrome-extension/issues">Support</a></p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/folzi-smart-file-picker-d/ciclcbcbjjoaljnnopnioehlmabdpojb"><strong>Add to Chrome</strong></a> | <a href="https://folzi.up.railway.app"><strong>Website</strong></a> | <a href="#what-you-can-do">Features</a> | <a href="#how-to-start">How to start</a> | <a href="#free-and-pro">Free and Pro</a> | <a href="PRIVACY.md">Privacy policy</a> | <a href="https://github.com/ThevinMalaka/folzi-chrome-extension/issues">Support</a></p>
 
 ![Folzi: The right file. Every upload.](images/banner.png)
 
