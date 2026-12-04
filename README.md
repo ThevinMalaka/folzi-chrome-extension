@@ -136,4 +136,6 @@ Issues are public. Please do not post your license key, email address, install I
 
 This repository holds Folzi's public information, privacy policy and support. The extension source code is not published here.
 
+Developed by [thevinmalaka](https://lk.linkedin.com/in/thevinmalaka).
+
 Copyright 2026 Folzi. All rights reserved.
