@@ -1,6 +1,6 @@
 # Folzi Privacy Policy
 
-Last updated: 2 December 2026
+Last updated: 6 December 2026
 
 This policy applies to the Folzi Chrome extension and the Folzi website used for licenses and support pages.
 
@@ -93,12 +93,12 @@ We may also disclose data if the law requires it.
 | Alarms | Runs the daily check-in and license check, and clears old activity |
 | Side panel | Keeps Folzi open beside a page |
 | Active tab | Shows and changes Folzi's setting for the site you are on |
-| Offscreen document | Reads a downloaded file you choose, only after you turn on Chrome's "Allow access to file URLs" |
+| Offscreen document | Lists the files in your Downloads folder and reads a file you choose, only after you turn on Chrome's "Allow access to file URLs" |
 | Context menus | Adds "Paste from Folzi" when you right-click a text box |
 | Downloads and opening downloads (optional) | Lists, manages and opens your Chrome downloads when you ask |
 | Download popup (optional) | After you allow downloads, and unless you switch it off, hides Chrome's download bubble and shows Folzi's own card with the progress. Chrome's own warning still appears for unsafe files. The website you are on cannot read the card |
 | Clipboard read (optional) | Saves what is on your clipboard when you press the button |
-| File URLs (optional) | Reads a downloaded file by its location. Read-only |
+| File URLs (optional) | Lists the files in your Downloads folder (so renamed and moved files are found) and reads a file by its location when you preview or attach it. Read-only, on your computer |
 
 ## Chrome Web Store Limited Use
 
