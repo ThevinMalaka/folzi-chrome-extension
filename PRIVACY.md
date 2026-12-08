@@ -1,6 +1,6 @@
 # Folzi Privacy Policy
 
-Last updated: 6 December 2026
+Last updated: 8 December 2026
 
 This policy applies to the Folzi Chrome extension and the Folzi website used for licenses and support pages.
 
@@ -44,7 +44,7 @@ The install ID is random and created on your computer. It is not linked to your 
 
 We never receive your files, file names, folder names, clipboard, tags, the pages you visit or what you type on websites. Folzi does not send feature-usage statistics.
 
-**IP address:** Our server sees your network (IP) address when Folzi contacts it, as every website does. We use it only in memory, turned into a one-way code, to limit abuse and do not save it in our database. Our hosting provider may process it and keep its own logs. If a network provider gives us a two-letter country code, we may store that code with the install record or check-in.
+**IP address:** Our server sees your network (IP) address when Folzi contacts it, as every website does. We use it only in memory, for two things: turned into a one-way code to limit abuse, and looked up in a country list kept on our own server to find your two-letter country code (for example "LK"), which we store with the install record. We do not save the address itself in our database, and the lookup does not send it anywhere. Our hosting provider may process it and keep its own logs. Country data: [IP Geolocation by DB-IP](https://db-ip.com).
 
 **Cookie:** When you start a trial, our server sets one cookie in your browser that says a trial was used. It holds no ID and lasts up to 400 days. It stops a second trial after reinstalling. You can delete it in Chrome.
 
